@@ -1,4 +1,4 @@
-Welcome to the Team Vapor fork of Pheonx - soon to become VaporArcade.
+Welcome to the Team Vapor fork of Phoenix - soon to become VaporArcade.
 
 The code base lives here for now while it is in transition. Eventually the goal is to have 3-4 projects (repositories).
 
