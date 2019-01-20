@@ -17,6 +17,7 @@ and QBS is installed in qtcreator
 
 3.) Discuss building VaporArcade (run QBS!)
    - open Qt Creator and configure your kits [Adding Kits](http://doc.qt.io/qtcreator/creator-targets.html)
-
+   - open the top level project located in the root project directory phoenix-vapor.qbs
+   - press build
 4.) Meta Data deploy and initial configuration after compilation.
    .... meta data....
